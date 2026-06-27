@@ -1,0 +1,21 @@
+{
+  "name": "GTA VI GRIND — Savings Tracker",
+  "short_name": "GTA VI GRIND",
+  "description": "Save money for GTA VI Ultimate Edition. Track daily savings, countdown to launch day!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#060610",
+  "theme_color": "#FF1E90",
+  "icons": [
+    {
+      "src": "/images/gta-vi-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["finance", "utilities"],
+  "lang": "en",
+  "dir": "ltr"
+}
